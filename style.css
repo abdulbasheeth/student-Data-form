@@ -1,0 +1,90 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-size: 23px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    background-color: lightsalmon;
+}
+
+.border-form{
+
+   margin-left: 31%;
+}
+
+.name-table,
+.age-table,
+.gender-table,
+.department-table,
+.email-table {
+    text-align: left;
+    padding: 5px;
+}
+
+.table-form{
+        padding: 20px;
+}
+
+.border-form input,
+.border-form select{
+
+    margin: 3px;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;   
+    
+}
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number]{
+   appearance: textfield; /* For newer browsers */
+}
+
+.name-table th,
+.age-table th,
+.gender-table th,
+.department-table th,
+.email-table th{
+
+  padding: 8px;
+}
+
+.save-btn{
+    width: 90%;
+    margin: 5px;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+    padding: 5px;
+    background-color: lightseagreen;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.save-btn:hover{
+
+    opacity: 0.8;
+}
+
+
+.output-heading th{
+
+
+         padding: 10px;
+         padding-left: 55px;
+         padding-right: 55px;    
+
+}
+
+
+
+

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Data Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="form-list">
+    <h1>Students Data Form</h1>
+    
+    <!-- Form Table -->
+    <table class="border-form" border="2">
+        <tr>
+            <th class="name-table">Name</th>
+            <td><input type="text" placeholder="Enter the name" id="tablename"></td>
+        </tr>
+        <tr>
+            <th class="age-table">Age</th>
+            <td><input type="number" placeholder="Enter your age" id="tableage"></td>
+        </tr>
+        <tr>
+            <th class="gender-table">Gender</th>
+            <td>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+            </td>
+        </tr>
+        <tr>
+            <th class="department-table">Department</th>
+            <td>
+                <select id="tablecourse">
+                    <option>Full Stack Development</option>
+                    <option>JavaScript</option>
+                    <option>Node.js</option>
+                    <option>React.js</option>
+                    <option>CSS</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <th class="email-table">Email</th>
+            <td><input type="text" placeholder="Enter your email" id="tableemail"></td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <button class="save-btn" onclick="savedata(event)">Save</button>
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Output Table Below Form -->
+    <h2>Student List</h2>
+    <table class="output-heading" id="outputtable" border="2">
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Department</th>
+            <th>Email</th>
+        </tr>
+    </table>
+</div>
+
+<script src="regform.js"></script>
+</body>
+</html>
